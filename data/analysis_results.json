@@ -1,0 +1,42 @@
+[
+  {
+    "competitor": "Союзмультфильм",
+    "url": "souzmult.ru",
+    "design_score": 7,
+    "animation_potential": 9,
+    "visual_style_score": 8,
+    "insight": "Сильный фокус на узнаваемости бренда через культовых героев из советского наследия."
+  },
+  {
+    "competitor": "Паровоз",
+    "url": "parovoz.tv",
+    "design_score": 7,
+    "animation_potential": 9,
+    "visual_style_score": 8,
+    "insight": "Яркий и динамичный образ привлекает внимание целевой аудитории – детей и родителей."
+  },
+  {
+    "competitor": "Animaccord",
+    "url": "animaccord.com",
+    "design_score": 6,
+    "animation_potential": 9,
+    "visual_style_score": 8,
+    "insight": "Доминирующая графика создаёт сильную эмоциональную связь со зрителем (детская целевая аудитория)."
+  },
+  {
+    "competitor": "КиноАтис",
+    "url": "kinoatis.ru",
+    "design_score": 7,
+    "animation_potential": 9,
+    "visual_style_score": 8,
+    "insight": "Фокус на продвижении нового фильма через крупный баннер и яркие образы героев."
+  },
+  {
+    "competitor": "Смешарики",
+    "url": "smeshariki.ru",
+    "design_score": 7,
+    "animation_potential": 9,
+    "visual_style_score": 8,
+    "insight": "Акцент на узнаваемых персонажах мультфильма привлекает внимание целевой аудитории – детей и родителей."
+  }
+]
